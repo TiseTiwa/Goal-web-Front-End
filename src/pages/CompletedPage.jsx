@@ -21,7 +21,7 @@ const CompletedPage = () => {
     const userId = getUserId();
     try {
       const res = await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/completed?userId=${userId}`
+        `https://goal-web-back-end.onrender.com/api/goals/completed?userId=${userId}`
       );
       const data = await res.json();
       setCompletedGoals(data);

@@ -22,7 +22,7 @@ const ProgressPage = () => {
     const userId = getUserId();
     try {
       const fetchEachGoal = await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/${id}?userId=${userId}`
+        `https://goal-web-back-end.onrender.com/api/goals/${id}?userId=${userId}`
       );
 
       if (fetchEachGoal.ok) {
@@ -46,7 +46,7 @@ const ProgressPage = () => {
 
     try {
       const patchedGoal = await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/${id}/progress`,
+        `https://goal-web-back-end.onrender.com/api/goals/${id}/progress`,
         {
           method: "PATCH",
           headers: {

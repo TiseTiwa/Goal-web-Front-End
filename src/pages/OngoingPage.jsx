@@ -22,7 +22,7 @@ const OngoingPage = () => {
     const userId = getUserId();
     try {
       const response = await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/ongoing?userId=${userId}`
+        `https://goal-web-back-end.onrender.com/api/goals/ongoing?userId=${userId}`
       );
       const data = await response.json();
       setOngoingGoals(data);
@@ -36,7 +36,7 @@ const OngoingPage = () => {
   const handleDelete = async (id) => {
     try {
       await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/${id}/delete`,
+        `https://goal-web-back-end.onrender.com/api/goals/${id}/delete`,
         {
           method: "DELETE",
         }

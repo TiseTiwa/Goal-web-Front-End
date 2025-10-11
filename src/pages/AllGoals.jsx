@@ -23,7 +23,7 @@ const AllGoals = () => {
   const fetchGoals = async () => {
     try {
       const res = await fetch(
-        `https://goalweb-backend-b094.onrender.com/api/goals/all?userId=${userId}`
+        `https://goal-web-back-end.onrender.com/api/goals/all?userId=${userId}`
       );
       const data = await res.json();
       setGoals(data);
